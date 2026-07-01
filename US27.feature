@@ -4,11 +4,13 @@ Feature: Reportes analíticos de generación de residuos
   Para planificar mejor las rutas y frecuencias de recolección
 
   Scenario: Generación de reporte por zona
-    Given el administrador accede a "Reportes Analíticos"
-    When selecciona zona, tipo de residuo y rango de fechas
-    Then el sistema muestra gráficos de barras y mapas de calor con los patrones de generación
+    Given el administrador ha accedido correctamente a su cuenta municipal
+    When selecciona el apartado de “Estadísticas”
+    Then el sistema muestra gráficos con las comparativas del mes actual y el mes anterior
+
 
   Scenario: Exportación de reporte para toma de decisiones
     Given el administrador necesita presentar datos a la alcaldía
     When presiona "Exportar Excel/PDF"
-    Then se descarga el reporte completo con tablas, gráficos y resumen ejecutivo
+    Then se descarga el reporte completo.
+

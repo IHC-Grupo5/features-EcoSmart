@@ -8,7 +8,3 @@ Feature: Registro de cuenta institucional
     When el equipo EcoSmart valida los datos en un máximo de 48 horas
     Then se activa la cuenta institucional y se notifica por correo
 
-  Scenario: Datos incompletos
-    Given el representante no llena todos los campos obligatorios
-    When presiona "Enviar solicitud"
-    Then el sistema resalta los campos faltantes y no permite continuar

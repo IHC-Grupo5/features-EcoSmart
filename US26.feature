@@ -12,8 +12,3 @@ Feature: Panel de control de contenedores IoT para administradores
     Given un contenedor supera el 85% de capacidad
     When el sistema detecta el umbral crítico
     Then envía una alerta al panel del administrador con la ubicación exacta y el tipo de residuo afectado
-
-  Scenario: Filtrado por zona o tipo de contenedor
-    Given el administrador activa filtros de zona geográfica
-    When aplica el filtro
-    Then el mapa y la lista se actualizan mostrando solo los contenedores del área seleccionada

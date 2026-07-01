@@ -7,8 +7,3 @@ Feature: Gestión de usuarios y roles institucionales
     Given el administrador accede a "Gestión de usuarios"
     When crea un nuevo usuario tipo Operario con correo y zona asignada
     Then el nuevo usuario recibe credenciales por correo y accede solo a su zona asignada
-
-  Scenario: Revocación de acceso
-    Given el administrador necesita eliminar el acceso de un usuario
-    When desactiva la cuenta desde el panel
-    Then el usuario queda inactivo de forma inmediata y no puede iniciar sesión
